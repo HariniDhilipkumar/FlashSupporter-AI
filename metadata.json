@@ -1,0 +1,6 @@
+{
+  "name": "FlashSupporter AI – Disaster Response and Donation Coordination System",
+  "description": "Connect disaster-affected communities with people willing to donate essential items across Sri Lanka, featuring disaster alerts, donation tracking, community needs, and AI preparedness guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
